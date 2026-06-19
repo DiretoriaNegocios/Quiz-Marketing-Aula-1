@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes" />
+  <title>Quiz · Marketing Kotler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="quiz-wrapper" id="app">
+  <header style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    <h1>📘 Quiz · Marketing</h1>
+    <span style="font-weight: 500; background: #dce8ef; padding: 0.2rem 1rem; border-radius: 40px; font-size: 0.85rem; color: #1c4b5a;" id="questionCounter">1 / 10</span>
+  </header>
+  <div class="subhead">De acordo com Kotler &amp; Armstrong</div>
+  <div class="progress-container">
+    <div class="progress-fill" id="progressFill" style="width: 10%;"></div>
+  </div>
+
+  <!-- container das perguntas -->
+  <div id="quizContainer">
+    <!-- renderizado via JS -->
+  </div>
+
+  <!-- rodapé com navegação / reinício -->
+  <div class="navigation" id="navButtons">
+    <button class="btn btn-secondary" id="prevBtn" disabled>◀ Anterior</button>
+    <button class="btn btn-primary" id="nextBtn">Próxima ▶</button>
+    <button class="btn btn-restart" id="restartBtn" style="display: none;">↻ Reiniciar</button>
+  </div>
+  <div class="footer-credits">Marketing · 10 questões · referência Kotler &amp; Armstrong</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
